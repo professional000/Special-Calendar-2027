@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100b1d">
+  <title>2027 Premium Calendar</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app-shell">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">✦</span>
+      <div>
+        <b>MY CALENDAR</b>
+        <small>2027 • PERSONAL PLANNER</small>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" id="langBtn">தமிழ்</button>
+      <button class="icon-btn" id="installBtn" hidden>⇩</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow" id="heroEyebrow">YOUR YEAR, BEAUTIFULLY ORGANIZED</div>
+        <h1><span id="heroMonth">January</span><em>2027</em></h1>
+        <p id="heroQuote">Make every day meaningful.</p>
+        <div class="today-chip" id="todayChip"></div>
+      </div>
+      <div class="hero-controls">
+        <button class="round-btn" id="prevMonth">‹</button>
+        <button class="today-btn" id="goToday">Today</button>
+        <button class="round-btn" id="nextMonth">›</button>
+      </div>
+    </section>
+
+    <section class="calendar-card">
+      <div class="month-heading">
+        <div>
+          <span class="eyebrow" id="monthLabel">MONTH VIEW</span>
+          <h2 id="monthTitle">January 2027</h2>
+        </div>
+        <div class="month-count" id="monthCount"></div>
+      </div>
+      <div class="weekdays" id="weekdays"></div>
+      <div class="days-grid" id="daysGrid"></div>
+      <div class="legend">
+        <span><i class="dot today-dot"></i>Today</span>
+        <span><i class="dot festival-dot"></i>Festival</span>
+        <span><i class="dot event-dot"></i>Marked date</span>
+      </div>
+    </section>
+
+    <section class="below-grid">
+      <article class="panel">
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">SELECTED DATE</span>
+            <h3 id="selectedDate">Choose a date</h3>
+          </div>
+          <span class="calendar-symbol">◷</span>
+        </div>
+
+        <div id="selectedInfo" class="selected-info">
+          Choose a date to add a note.
+        </div>
+
+        <label class="field-label" for="noteInput">Personal Note</label>
+        <textarea id="noteInput" rows="3"
+          placeholder="Write something to remember..."></textarea>
+
+        <div class="form-row">
+          <input id="eventTitle" type="text"
+            placeholder="Birthday / Important event name">
+          <select id="eventType">
+            <option value="birthday">🎂 Birthday</option>
+            <option value="important">★ Important Date</option>
+          </select>
+        </div>
+
+        <div class="button-row">
+          <button class="primary-btn" id="saveNote">Save Note</button>
+          <button class="secondary-btn" id="addEvent">Add Reminder</button>
+        </div>
+        <div class="saved-events" id="savedEvents"></div>
+      </article>
+
+      <aside class="panel">
+        <div class="panel-heading">
+          <div>
+            <span class="eyebrow">DON'T FORGET</span>
+            <h3>Upcoming Reminders</h3>
+          </div>
+          <span class="calendar-symbol">✧</span>
+        </div>
+        <div id="upcomingList" class="upcoming-list"></div>
+
+        <div class="divider"></div>
+
+        <div class="panel-heading compact">
+          <div>
+            <span class="eyebrow">TAMIL CALENDAR</span>
+            <h3>2027 Festivals</h3>
+          </div>
+        </div>
+        <div id="festivalList" class="festival-list"></div>
+        <p class="small-note" id="festivalNote">
+          Festival dates may vary. Verify with local panchangam.
+        </p>
+      </aside>
+    </section>
+  </main>
+
+  <footer>
+    ✦ Made for your moments · 2027
+    <span class="footer-right">Saved on this device</span>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
